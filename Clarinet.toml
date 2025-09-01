@@ -9,6 +9,16 @@ requirements = []
 path = 'contracts/Libchain.clar'
 clarity_version = 3
 epoch = 3.1
+
+[contracts.digital-exchange]
+path = 'contracts/digital-exchange.clar'
+clarity_version = 3
+epoch = 3.1
+
+[contracts.inter-library-loans]
+path = 'contracts/inter-library-loans.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
